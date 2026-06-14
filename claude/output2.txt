@@ -1,0 +1,102 @@
+Loading dataset...
+
+=== Phase 7A: Confirm F2230 leakage ===
+F2230 vs Target:
+F3924     0   1
+F2230          
+Dec25     0  10
+Nov25     0  23
+Oct25  9001   0
+Sep25     0  48
+
+=== Phase 7B: Categorical features vs target ===
+
+F3886 vs Target:
+               mule_count  total  mule_rate_%
+F3886                                        
+MSME Medium             1     71         1.41
+Savings                76   5956         1.28
+Current                 4   2051         0.20
+MSME Micro              0    337         0.00
+Staff Loans             0    108         0.00
+Retail Others           0     22         0.00
+Retail LA TDR           0     19         0.00
+PL                      0      3         0.00
+MSME Small              0    242         0.00
+Agri Adv                0     96         0.00
+All Others              0     10         0.00
+MSME LA TDR             0     20         0.00
+ML                      0      4         0.00
+HL                      0     10         0.00
+Gold Loan               0     23         0.00
+Corp Adv                0     23         0.00
+Term Deposit            0     87         0.00
+
+F3889 vs Target:
+       mule_count  total  mule_rate_%
+F3889                                
+L365D           5    397         1.26
+L180D           3    313         0.96
+G365D          72   7544         0.95
+L31D            1    148         0.68
+L14D            0     87         0.00
+L7D             0    386         0.00
+L90D            0    207         0.00
+
+F3890 vs Target:
+       mule_count  total  mule_rate_%
+F3890                                
+R              29   2015         1.44
+SU             21   2390         0.88
+U              13   1777         0.73
+M              18   2900         0.62
+
+F3891 vs Target:
+              mule_count  total  mule_rate_%
+F3891                                       
+student               23   1185         1.94
+agriculture           14   1112         1.26
+retired                1     96         1.04
+salaried              14   1909         0.73
+selfemployed          26   3951         0.66
+housewife              3    660         0.45
+others                 0    169         0.00
+
+F3892 vs Target:
+       mule_count  total  mule_rate_%
+F3892                                
+M              63   5007         1.26
+F              13   1416         0.92
+O               0     61         0.00
+
+F3893 vs Target:
+           mule_count  total  mule_rate_%
+F3893                                    
+RETAIL             76   6437         1.18
+CORPORATE           5   2645         0.19
+
+=== Phase 7C: Fix the baseline properly ===
+Class distribution after dropna: {0: 1244, 1: 9}
+roc_auc: [0.647 0.376 0.849 0.347 0.609] | mean: 0.566
+f1: [0. 0. 0. 0. 0.] | mean: 0.0
+recall: [0. 0. 0. 0. 0.] | mean: 0.0
+precision: [0. 0. 0. 0. 0.] | mean: 0.0
+
+=== Phase 7D: Account age from F3888 ===
+Account age stats:
+        count    mean     std   min     25%     50%     75%      max
+F3924                                                               
+0      9001.0  3134.8  2848.4 -58.0   795.0  2848.0  4531.0  45927.0
+1        81.0  3262.1  2603.8  35.0  1604.0  3004.0  4138.0  13784.0
+
+New account (<30 days) mule rate:
+is_new_account
+0    0.0096
+1    0.0000
+Name: F3924, dtype: float64
+
+=== Phase 7E: Clean dataset shape after drops ===
+Original shape:  (9082, 3928)
+Columns dropped: 1191
+Clean shape:     (9082, 2737)
+Mule accounts remaining: 81

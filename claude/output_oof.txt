@@ -1,0 +1,36 @@
+Loading dataset...
+Running 5-Fold OOF LightGBM...
+Fold 1 done
+Fold 2 done
+Fold 3 done
+Fold 4 done
+Fold 5 done
+
+=== OOF Final Metrics ===
+OOF ROC-AUC   : 0.9674
+OOF PR-AUC    : 0.8097
+OOF Recall    : 0.6420
+OOF Precision : 0.9630
+OOF F1        : 0.7704
+
+=== Top-K Capture Table ===
+Top 50
+Mules Found = 49
+Recall = 60.5%
+Precision = 98.0%
+
+Top 100
+Mules Found = 63
+Recall = 77.8%
+Precision = 63.0%
+
+Top 150
+Mules Found = 66
+Recall = 81.5%
+Precision = 44.0%
+
+Top 200
+Mules Found = 70
+Recall = 86.4%
+Precision = 35.0%
+

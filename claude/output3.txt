@@ -1,0 +1,105 @@
+Loading dataset...
+
+=== Phase 8A: Fix baseline with LightGBM ===
+Samples used: 9082 | Mules: 81
+Scale pos weight: 111.1
+roc_auc: [0.867 0.741 0.794 0.872 0.774] | mean: 0.809
+f1: [0.211 0.414 0.19  0.435 0.316] | mean: 0.313
+recall: [0.125 0.353 0.125 0.312 0.188] | mean: 0.221
+average_precision: [0.168 0.368 0.245 0.365 0.22 ] | mean: 0.273
+
+=== Phase 8B: Feature importance from LightGBM ===
+Feature importance (known features):
+feature  importance
+  F2956         524
+  F3836         481
+  F2737         479
+  F2582         428
+  F2678         427
+  F3887         427
+  F3894         401
+   F527         353
+   F115         353
+   F531         334
+   F321         327
+  F3043         196
+  F2122         139
+  F3891          94
+   F670          89
+  F2082          79
+  F3889          47
+  F1692          21
+
+=== Phase 8C: Find top features from full columns ===
+Top 50 most important features:
+feature  importance
+  F3912         216
+  F3921         102
+   F781          75
+  F3811          73
+   F849          67
+  F1685          61
+  F2889          59
+   F469          57
+   F741          54
+  F3919          53
+   F840          53
+   F362          49
+  F1165          47
+   F109          40
+  F2891          38
+  F3805          31
+   F457          30
+  F3537          29
+  F3899          28
+  F2385          27
+    F13          26
+  F3862          26
+     F1          24
+  F2009          24
+   F733          24
+   F364          23
+   F302          23
+  F2253          21
+  F3856          21
+  F1602          19
+  F3799          19
+  F2076          18
+  F1813          17
+   F739          17
+  F3643          17
+  F3920          17
+  F3897          16
+  F2030          15
+  F1903          14
+   F454          14
+  F3923          14
+     F4          13
+   F471          13
+   F228          13
+  F3898          12
+   F116          12
+   F226          12
+  F2012          12
+  F2484          12
+  F1905          11
+
+Known features in top 50: []
+
+=== Phase 8D: Engineer account age feature properly ===
+Mule rate by age bucket (ordered):
+               sum  count    mean
+F3889_ordinal                    
+1                0    386  0.0000
+2                0     87  0.0000
+3                1    148  0.0068
+4                0    207  0.0000
+5                3    313  0.0096
+6                5    397  0.0126
+7               72   7544  0.0095
+
+Account age days stats by class:
+        count    mean     std   min     25%     50%     75%      max
+F3924                                                               
+0      9001.0  3135.0  2848.0 -58.0   795.0  2848.0  4531.0  45927.0
+1        81.0  3262.0  2604.0  35.0  1604.0  3004.0  4138.0  13784.0

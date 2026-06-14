@@ -1,0 +1,178 @@
+Loading dataset...
+=== Phase 1 ===
+F3924
+0    9001
+1      81
+Name: count, dtype: int64
+F3924
+0    0.991
+1    0.009
+Name: proportion, dtype: float64
+Missing in target: 0
+
+=== Phase 2 ===
+Rows: 9082
+Columns: 3925
+
+Data types:
+ float64    3876
+int64        41
+object        8
+Name: count, dtype: int64
+
+First 3 rows:
+    Unnamed: 0  F1  F2  F3  F4  F5  ...  F3919  F3920  F3921  F3922  F3923  F3924
+0           1 NaN NaN NaN NaN NaN  ...      1      0      0      1      0      0
+1           2 NaN NaN NaN NaN NaN  ...      1      0      1      0      0      0
+2           3 NaN NaN NaN NaN NaN  ...      1      0      0      1      0      0
+
+[3 rows x 3925 columns]
+
+=== Phase 3 ===
+Missing %
+F115     0.039
+F321     0.009
+F527     0.087
+F531     0.071
+F670     0.002
+F1692    0.001
+F2082    0.001
+F2122    0.000
+F2582    0.375
+F2678    0.283
+F2737    0.012
+F2956    0.113
+F3043    0.641
+F3836    0.000
+F3887    0.000
+F3889    0.000
+F3891    0.000
+F3894    0.000
+dtype: float64
+Mean by class
+        F115   F321   F527   F531  ...    F3043         F3836    F3887   F3894
+F3924                              ...                                        
+0      0.591  1.153  1.001  1.439  ...  232.453 -4.894126e+07  103.783  34.328
+1      0.721  1.111  0.979  1.381  ...  129.929  1.486627e+06  107.617  32.840
+
+[2 rows x 16 columns]
+Value ranges
+          F115     F321     F527  ...         F3836    F3887    F3894
+count  8724.00  8997.00  8294.00  ...  9.082000e+03  9082.00  9079.00
+mean      0.59     1.15     1.00  ... -4.849150e+07   103.82    34.31
+std       0.22     0.40     0.75  ...  5.858289e+08    93.52    17.32
+min       0.00     0.00     0.00  ... -2.028284e+10     0.00    -2.00
+25%       0.45     1.00     0.83  ...  4.415469e+04    27.00    25.00
+50%       0.53     1.07     1.00  ...  3.812863e+05    94.00    34.00
+75%       0.70     1.29     1.13  ...  2.015515e+06   150.00    44.00
+max       1.00    10.60    48.42  ...  1.615585e+10  1510.00    94.00
+
+[8 rows x 16 columns]
+
+=== Phase 4 ===
+Columns with >80% missing: 906
+Constant columns: 296
+Binary columns: 526
+
+Missingness distribution:
+missing_pct
+(-0.01, 0.1]    2539
+(0.1, 0.3]       125
+(0.3, 0.5]       122
+(0.5, 0.8]       232
+(0.8, 1.0]       906
+Name: count, dtype: int64
+
+=== Phase 5 ===
+Categorical columns found: ['F2230', 'F3886', 'F3888', 'F3889', 'F3890', 'F3891', 'F3892', 'F3893']
+
+F2230:
+ F2230
+Oct25    9001
+Sep25      48
+Nov25      23
+Dec25      10
+Name: count, dtype: int64
+
+F3886:
+ F3886
+Savings          5956
+Current          2051
+MSME Micro        337
+MSME Small        242
+Staff Loans       108
+Agri Adv           96
+Term Deposit       87
+MSME Medium        71
+Corp Adv           23
+Gold Loan          23
+Retail Others      22
+MSME LA TDR        20
+Retail LA TDR      19
+HL                 10
+All Others         10
+ML                  4
+PL                  3
+Name: count, dtype: int64
+
+F3888:
+ F3888
+9-19-2025     24
+9-17-2025     20
+10-13-2025    18
+9-23-2025     16
+11-7-2025     16
+              ..
+1-10-2023      1
+10-6-2006      1
+1-13-2023      1
+1-18-2023      1
+9-24-2007      1
+Name: count, Length: 4292, dtype: int64
+
+F3889:
+ F3889
+G365D    7544
+L365D     397
+L7D       386
+L180D     313
+L90D      207
+L31D      148
+L14D       87
+Name: count, dtype: int64
+
+F3890:
+ F3890
+M     2900
+SU    2390
+R     2015
+U     1777
+Name: count, dtype: int64
+
+F3891:
+ F3891
+selfemployed    3951
+salaried        1909
+student         1185
+agriculture     1112
+housewife        660
+others           169
+retired           96
+Name: count, dtype: int64
+
+F3892:
+ F3892
+M    5007
+F    1416
+O      61
+Name: count, dtype: int64
+
+F3893:
+ F3893
+RETAIL       6437
+CORPORATE    2645
+Name: count, dtype: int64
+
+=== Phase 6 ===
+ROC-AUC with known features only: [0.92  0.597 0.624 0.369 0.678]
+Mean: 0.638

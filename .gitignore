@@ -1,0 +1,10 @@
+# Ignore dataset
+DataSet.csv
+
+# Python/ML artifacts
+*.pkl
+*.pyc
+__pycache__/
+.env
+.ipynb_checkpoints/
+.DS_Store
