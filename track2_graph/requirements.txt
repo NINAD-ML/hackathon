@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+networkx
+lightgbm
+# GNN (Part C) only:
+torch
+torch-geometric
