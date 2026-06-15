@@ -1,0 +1,70 @@
+Loading dataset...
+Recomputing stable features...
+Training final model...
+Calculating SHAP values...
+
+Top 20 Alerts with Reason Codes:
+
+Alert #1 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3805']
+
+Alert #2 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3805', 'F2387']
+
+Alert #3 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3898', 'F3805']
+
+Alert #4 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3898', 'F3805']
+
+Alert #5 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3484', 'F159']
+
+Alert #6 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F2387']
+
+Alert #7 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3898', 'F2489']
+
+Alert #8 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3805', 'F2387']
+
+Alert #9 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F267', 'F3898', 'F3914']
+
+Alert #10 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3484']
+
+Alert #11 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3805']
+
+Alert #12 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3805']
+
+Alert #13 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3908', 'F3898', 'F3914']
+
+Alert #14 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3908']
+
+Alert #15 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3805', 'F2489']
+
+Alert #16 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3914', 'F3898', 'F3908']
+
+Alert #17 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3908']
+
+Alert #18 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3908', 'F3898', 'F3914']
+
+Alert #19 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3908', 'F3898', 'F3914']
+
+Alert #20 | Risk: 1.000 | Actual: 1
+  Top reasons: ['F3898', 'F3914', 'F3908']
+
+Saved: mule_risk_scores.csv
+Alerts generated: 100
+Mules in alerts: 81
